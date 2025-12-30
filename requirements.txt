@@ -1,0 +1,31 @@
+# Build Your First AI Agent - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Framework
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-anthropic>=0.1.0
+langchain-community>=0.0.20
+
+# LLM Providers
+anthropic>=0.18.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Web Search (Free - no API key needed)
+duckduckgo-search>=4.0.0
+
+# Optional: Alternative LLM (uncomment if using OpenAI)
+# langchain-openai>=0.0.5
+# openai>=1.10.0
+
+# Optional: Weather Tool (requires free OpenWeatherMap API key)
+# requests>=2.31.0
+
+# Optional: Enhanced file handling
+# chardet>=5.2.0
+
+# Testing (install with: pip install -r requirements.txt)
+pytest>=7.4.0
+pytest-cov>=4.1.0
