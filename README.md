@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Tests](https://img.shields.io/badge/Tests-70%20total-brightgreen.svg)
 
-> Complete code for the 4-part YouTube series by [Gheware DevOps AI](https://www.youtube.com/@gheware-devops-ai)
+> Complete code for the 4-part YouTube series by [Gheware DevOps AI](https://www.youtube.com/@ghewaredevopsai)
 >
 > **Watch the playlist:** [Build Your First AI Agent](https://www.youtube.com/playlist?list=PLqGvN2U9LT-uEffnRr4MW-eqeaX24OcmI)
 
@@ -311,7 +311,7 @@ This allows the agent to:
 - [Claude Code vs Copilot vs Cursor](https://www.youtube.com/watch?v=EUmSTacO1Mo)
 
 ### Community
-- Subscribe: [Gheware DevOps AI](https://www.youtube.com/@gheware-devops-ai)
+- Subscribe: [Gheware DevOps AI](https://www.youtube.com/@ghewaredevopsai)
 - Website: [brainupgrade.in](https://brainupgrade.in)
 - GitHub: [github.com/brainupgrade-in](https://github.com/brainupgrade-in)
 
@@ -329,6 +329,6 @@ Found a bug or want to add a feature?
 
 ---
 
-Made with ❤️ by [Gheware DevOps AI](https://www.youtube.com/@gheware-devops-ai)
+Made with ❤️ by [Gheware DevOps AI](https://www.youtube.com/@ghewaredevopsai)
 
 **Keep Building, Keep Learning!**
